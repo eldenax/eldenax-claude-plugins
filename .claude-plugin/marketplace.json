@@ -1,7 +1,8 @@
 {
   "name": "eldenax",
   "owner": {
-    "name": "eldenax"
+    "name": "Åke Elden",
+    "url": "https://github.com/eldenax"
   },
   "metadata": {
     "description": "Claude Code plugins for academic writing: literature reviews, second opinions, argument building and AI use declarations."
