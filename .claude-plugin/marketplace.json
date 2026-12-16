@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "claim-builder",
+      "name": "academic-claim-builder",
       "description": "Turn loose claims into precise theses with premises and objections, state a manuscript's contribution as a clear claim, and map every claim in a text to its sources, flagging what is unsupported.",
       "source": {
         "source": "url",
