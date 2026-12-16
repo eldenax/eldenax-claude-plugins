@@ -4,7 +4,7 @@
     "name": "eldenax"
   },
   "metadata": {
-    "description": "Claude Code plugins for academic philosophy: literature reviews and second opinions."
+    "description": "Claude Code plugins for academic philosophy: literature reviews, second opinions and argument building."
   },
   "plugins": [
     {
@@ -21,6 +21,14 @@
       "source": {
         "source": "url",
         "url": "https://github.com/AI-4-Phi/second-opinion.git"
+      }
+    },
+    {
+      "name": "claim-builder",
+      "description": "Turn loose claims into precise theses with premises and objections, state a manuscript's contribution as a clear claim, and map every claim in a text to its sources, flagging what is unsupported.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/eldenax/claim-builder.git"
       }
     }
   ]
