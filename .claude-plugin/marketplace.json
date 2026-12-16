@@ -1,0 +1,27 @@
+{
+  "name": "eldenax",
+  "owner": {
+    "name": "eldenax"
+  },
+  "metadata": {
+    "description": "Claude Code plugins for academic philosophy: literature reviews and second opinions."
+  },
+  "plugins": [
+    {
+      "name": "phillit",
+      "description": "Multi-agent system for authoring academic philosophy literature reviews.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/AI-4-Phi/PhilLit.git"
+      }
+    },
+    {
+      "name": "second-opinion",
+      "description": "Get a second opinion from Kimi, Gemini, OpenAI, DeepSeek, xAI, GLM (z.AI), or MiniMax via API, or from Claude via the Claude Code CLI. Feedback on code, plans, documents, arguments, or any work product.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/AI-4-Phi/second-opinion.git"
+      }
+    }
+  ]
+}
