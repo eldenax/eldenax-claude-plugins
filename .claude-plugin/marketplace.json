@@ -5,25 +5,9 @@
     "url": "https://github.com/eldenax"
   },
   "metadata": {
-    "description": "Claude Code plugins for academic writing: literature reviews, second opinions, argument building and AI use declarations."
+    "description": "Claude Code plugins for academic writing: argument building and AI use declarations."
   },
   "plugins": [
-    {
-      "name": "phillit",
-      "description": "Multi-agent system for authoring academic philosophy literature reviews.",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/AI-4-Phi/PhilLit.git"
-      }
-    },
-    {
-      "name": "second-opinion",
-      "description": "Get a second opinion from Kimi, Gemini, OpenAI, DeepSeek, xAI, GLM (z.AI), or MiniMax via API, or from Claude via the Claude Code CLI. Feedback on code, plans, documents, arguments, or any work product.",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/AI-4-Phi/second-opinion.git"
-      }
-    },
     {
       "name": "claim-builder",
       "description": "Turn loose claims into precise theses with premises and objections, state a manuscript's contribution as a clear claim, and map every claim in a text to its sources, flagging what is unsupported.",
