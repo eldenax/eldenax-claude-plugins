@@ -4,7 +4,7 @@
     "name": "eldenax"
   },
   "metadata": {
-    "description": "Claude Code plugins for academic philosophy: literature reviews, second opinions and argument building."
+    "description": "Claude Code plugins for academic writing: literature reviews, second opinions, argument building and AI use declarations."
   },
   "plugins": [
     {
@@ -29,6 +29,14 @@
       "source": {
         "source": "url",
         "url": "https://github.com/eldenax/claim-builder.git"
+      }
+    },
+    {
+      "name": "ai-use-compass",
+      "description": "Guides you through how you used generative AI in an article, thesis or project, checks each use against suggested norms for sustainable AI use, and writes an AI use log and a journal AI declaration in English, Norwegian or Swedish.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/eldenax/ai-use-compass.git"
       }
     }
   ]
